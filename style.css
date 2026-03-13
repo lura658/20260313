@@ -1,0 +1,187 @@
+*{
+    /* reset defaults for cleaner layout */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 20px; /*這裡是屬性，設定字體大小*/
+    /*稍微字距*/
+    letter-spacing: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html{
+    /*border: solid 3px rgb(43, 124, 81); /*這裡是選擇器，選擇html元素*/
+    /*background-color: rgb(205, 233, 242); /*這裡是屬性，設定背景顏色*/
+    height: 100%; 
+    width: 100%;
+}
+body{
+    /*border: solid 3px rgb(43, 124, 81); /*這裡是選擇器，選擇body元素*/
+    /*background-color: rgb(205, 233, 242); /*這裡是屬性，設定背景顏色*/
+    height: 100%;
+    width: 100%;
+    background-color: #f0eee9;
+    /*把.card div置中*/
+    display: flex; 
+    justify-content: center; /*左右置中*/
+    align-items: center; /*上下置中*/
+}
+.card{
+    /*: solid 3px rgb(43, 124, 81); /*這裡是選擇器，選擇card元素*/
+    background-color: rgb(230, 221, 174); /*這裡是屬性，設定背景顏色*/
+    width: 50vw;
+    min-height: 700px;
+    display: flex;
+    border: 5px solid #8B4513;
+}
+.left{
+    /*border: solid 3px rgb(43, 124, 81); /*這裡是選擇器，選擇left元素*/
+    /*background-color: rgb(230, 221, 174); /*這裡是屬性，設定背景顏色*/
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Roasted_coffee_beans.jpg/1280px-Roasted_coffee_beans.jpg');
+    background-size: cover;
+    background-position: center;
+    flex: 1;
+}
+.right{
+    background-color: rgb(250, 245, 240);
+    flex: 2;
+    padding: 30px;
+    overflow-y: auto;
+    line-height: 1.6;
+    color: #333;
+}
+h1, h2, h3 {
+    color: #5a2e0a;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+}
+h2 {
+    font-size: 1.8em;
+}
+h3 {
+    font-size: 1.2em;
+}
+
+
+h2{
+    /*border: solid 3px rgb(43, 124, 81); /*這裡是選擇器，選擇h2元素*/
+    /*background-color: rgb(230, 221, 174); /*這裡是屬性，設定背景顏色*/
+    /*margin: 10px 10px; /*這裡是屬性，設定外距*/
+    padding: 10px; /*這裡是屬性，設定內距*/
+}
+ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+li {
+    flex: 1;
+    padding: 10px;
+    box-sizing: border-box;
+    position: relative; /* for absolute extra text */
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin: 20px auto 0;
+    justify-content: center;
+}
+.button {
+    background-color: #8B4513;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+.button a {
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #a15f2b;
+}
+
+.li-btn a {
+    color: white;
+    text-decoration: none;
+}
+
+.li-btn:hover a {
+    /* keep decoration none to avoid layout shift */
+    text-decoration: none;
+    color: #ddd;
+}
+h1{
+    /*border: solid 3px rgb(43, 124, 81); /*這裡是選擇器，選擇h1元素*/
+    /*background-color: rgb(230, 221, 174); /*這裡是屬性，設定背景顏色*/
+    margin: 10px 10px; /*這裡是屬性，設定外距*/
+    padding: 10px; /*這裡是屬性，設定內距*/
+}
+
+/* button-like headings inside list items */
+.li-btn {
+    background-color: #8B4513;
+    color: white;
+    padding: 5px 10px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.li-btn a {
+    color: white;
+    text-decoration: none;
+    display: block;
+}
+
+/* hidden extra text */
+.extra {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.9);
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    z-index: 10;
+    margin-top: 5px;
+}
+
+
+/* show extra when hovering button */
+.li-btn:hover {
+    animation: shake 0.3s;
+}
+.li-btn:hover + .extra {
+    display: block;
+}
+
+/* shake animation */
+@keyframes shake {
+    0%,100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+/* ensure heading within button has no extra margin */
+.li-btn h3 {
+    margin: 0;
+    font-size: 18px;
+    color:#ddd
+}
+
+/* paragraph and list spacing */
+.right p, .right ul {
+    margin-bottom: 15px;
+}
+
